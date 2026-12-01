@@ -34,6 +34,7 @@ release is tagged, that section is renamed to the version and a new
   and configurable `WIKI_DIR` / `WIKI_URL`.
 - record snippet creation dates and publish the wiki
 - add one more snippet
+- one more snippet
 
 ### Changed
 
