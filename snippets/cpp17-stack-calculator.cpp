@@ -1,4 +1,4 @@
-// @desc: TODO: what is this snippet verifying?
+// @desc: a really simple double stack-based calculator
 // @created: 2026-12-01
 // @std: c++17
 //

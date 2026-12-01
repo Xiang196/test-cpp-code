@@ -49,6 +49,7 @@ release is tagged, that section is renamed to the version and a new
 - Both READMEs document the per-snippet data layout and the file-I/O rules.
 - `make commit` now prompts for a commit message and a `Changelog.md` entry,
   runs tests, stages, commits, and offers to push.
+- add desc for latest snippet
 
 ### Fixed
 
